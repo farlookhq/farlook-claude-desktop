@@ -1,0 +1,1 @@
+Use Farlook to check this sentence against MDN: “fetch rejects the promise whenever the server returns a 404.” Quote the relevant line, link the page and suggest a corrected sentence.
