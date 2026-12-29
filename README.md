@@ -21,6 +21,16 @@ Choose **Continue → No sign-in** for guest access. Enable Farlook in a new con
 To connect a workspace, use `https://farlook.dev/v1/mcp/oauth` and select OAuth
 with automatic registration (DCR). Approve the workspace in your browser.
 
+## Farlook Data
+
+Use the workspace connector above and select the matching permission during
+sign-in (`social` for Social). Reconnect if your existing grant lacks this scope.
+Guest access excludes Data. Ask Claude to use `data_categories`, `data_platforms`
+and `data_methods` to list choices. Inspect `data_platform` with `platform` and
+`data_method` with `id` such as `twitter.search`. This is free. Check availability,
+price and input schema before authorizing `data_call` with `id` and `params`.
+Each page can spend credits.
+
 ## Try it
 
 ```text
